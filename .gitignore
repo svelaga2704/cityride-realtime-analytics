@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Python / notebooks cache
+.ipynb_checkpoints/
+__pycache__/
+
+# Big/raw data (don’t version large files)
+data/
+*.hyper
+*.log
